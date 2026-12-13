@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enchanted Escapes</title>
+    <link rel="icon" type="image/png" href="images/footersmolenice.png">
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="menu">
+                <a href="index.html" class="bubbles" data-sk="Domov" data-en="Home" data-da="Hjem">Home</a>
+
+                <a href="smolenice.html" class="bubbles" data-sk="Zámok Smolenice" data-en="Castle Smolenice"
+                    data-da="Smolenice Slot">Castle Smolenice</a>
+
+                <a href="kamen.html" class="bubbles" data-sk="Červený Kameň" data-en="Red stone castle"
+                    data-da="Rødsten Slot">Red stone castle</a>
+
+                <a href="krupa.html" class="bubbles" data-sk="Kaštieľ Dolná Krupá" data-en="Dolná Krupá Manor House"
+                    data-da="Dolná Krupá Herregård">Dolná Krupá Manor House</a>
+            </div>
+            <!-- search bar -->
+            <div class="box">
+                <div class="bar">
+                    <img src="images/serachicon.png" alt="Search" class="icon">
+                    <input type="text" id="searchInput" class="input" placeholder="Search places or words..."
+                        data-sk-placeholder="Hľadaj miesta alebo slová..."
+                        data-en-placeholder="Search places or words..."
+                        data-da-placeholder="Søg efter steder eller ord...">
+                    <button type="button" id="searchClear" class="clear" aria-label="Clear search">✕</button>
+                </div>
+                <div id="results" class="results"></div>
+            </div>
+            <!-- languages -->
+            <div class="lang">
+                <button type="button" class="btn" data-lang="sk">SK</button>
+                <span class="divider">/</span>
+                <button type="button" class="btn active" data-lang="en">EN</button>
+                <span class="divider">/</span>
+                <button type="button" class="btn" data-lang="da">DA</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- main content -->
+    <main class="container">
+        <div class="banner">
+            <img src="images/tree1.png" alt="" class="tree1">
+
+            <!-- hero banner using svg textPath so the arched title stays sharp and scales smoothly across screen sizes -->
+            <div class="title">
+                <h1 style="position: absolute; width: 1px; height: 1px; overflow: hidden;">Enchanted Escapes</h1>
+                <svg viewBox="0 0 1100 220" class="curve">
+                    <defs>
+                        <path id="arch" d="M 40,185 Q 550,25 1060,185" />
+                    </defs>
+                    <text class="heading">
+                        <textPath href="#arch" startOffset="50%" text-anchor="middle">
+                            Enchanted Escapes
+                        </textPath>
+                    </text>
+                </svg>
+
+                <p class="sub" data-sk="Skryté miesta" data-en="Hidden Places" data-da="Skjulte steder">
+                    Hidden Places
+                </p>
+            </div>
+
+            <img src="images/tree2.png" alt="" class="tree2">
+        </div>
+
+        <!-- trail section -->
+        <div class="trail">
+            <img src="images/roadimg.png" alt="" class="road road1">
+            <img src="images/roadimg.png" alt="" class="road road2">
+
+            <!-- 01. Smolenice card -->
+            <section class="card left">
+                <!-- left column -->
+                <div class="info">
+                    <h2>
+                        <span class="number">01.</span>
+                        <span data-sk="Smolenický zámok" data-en="Smolenice Castle" data-da="Smolenice Slot">Smolenice
+                            Castle</span>
+                    </h2>
+                    <p data-sk="Romantický rozprávkový zámok obklopený tichými lesmi Malých Karpát, peknými chodníkmi a výhľadmi z jeho typickej veže."
+                        data-en="A romantic, fairy-tale castle surrounded by quiet Little Carpathian forests, scenic walking trails, and sweeping views from its iconic tower."
+                        data-da="Et romantisk eventyrslot omgivet af stille skove i De Små Karpater, naturskønne stier og vid udsigt fra det ikoniske tårn.">
+                        A romantic, fairy-tale castle surrounded by quiet Little Carpathian forests,
+                        scenic walking trails, and sweeping views from its iconic tower.
+                    </p>
+                    <a href="smolenice.html" class="button" data-sk="ČÍTAŤ VIAC →" data-en="READ MORE →"
+                        data-da="LÆS MERE →">READ MORE →</a>
+                    <img src="images/stone1.png" alt="" class="decor rock1">
+                </div>
+
+                <!-- right column: main castle illustration -->
+                <div class="sketch">
+                    <img src="images/drawingsmolenice.png" alt="Smolenice Castle" class="castle">
+                    <img src="images/tree3.png" alt="" class="decor pines">
+                    <img src="images/stone2.png" alt="" class="decor rock2">
+                </div>
+            </section>
+
+            <!-- 02. Červený kameň card -->
+            <section class="card right">
+                <!-- left column: castle illustration and stone -->
+                <div class="sketch">
+                    <img src="images/redstonecastledrawing.png" alt="Červený Kameň Castle" class="castle">
+                    <img src="images/stone3.png" alt="" class="decor rock3">
+                </div>
+
+                <!-- right column -->
+                <div class="info">
+                    <h2>
+                        <span class="number">02.</span>
+                        <span data-sk="Hrad Červený Kameň" data-en="Červený Kameň Castle"
+                            data-da="Červený Kameň Slot">Červený Kameň Castle</span>
+                    </h2>
+                    <p data-sk="Historická kamenná pevnosť ukrytá v lese, známa svojimi rozsiahlymi pivnicami, šľachtickou históriou a povesťami."
+                        data-en="A historic stone fortress hidden in the forest, famous for its massive underground cellars, noble history, and dramatic legends."
+                        data-da="En historisk stenfæstning gemt i skoven, kendt for sine store kældre, adelige historie og dramatiske legender.">
+                        A historic stone fortress hidden in the forest, famous for its massive
+                        underground cellars, noble history, and dramatic legends.
+                    </p>
+                    <a href="kamen.html" class="button" data-sk="ČÍTAŤ VIAC →" data-en="READ MORE →"
+                        data-da="LÆS MERE →">READ MORE →</a>
+                </div>
+            </section>
+
+            <!-- 03. Dolná krupá card -->
+            <section class="card left">
+                <!-- left column -->
+                <div class="info">
+                    <h2>
+                        <span class="number">03.</span>
+                        <span data-sk="Kaštieľ Dolná Krupá" data-en="Dolná Krupá Manor House"
+                            data-da="Dolná Krupá Herregård">Dolná Krupá Manor House</span>
+                    </h2>
+                    <p data-sk="Pokojný klasicistický kaštieľ s rozsiahlým anglickým parkom, rozáriom a tichými zákutiami, kde kedysi pobýval a tvoril Ludwig van Beethoven."
+                        data-en="A peaceful classicist manor with a vast English park, historic rose garden, and quiet corners where Ludwig van Beethoven once stayed and composed."
+                        data-da="En fredelig klassicistisk herregård med en stor engelsk park, rosenhave og stille kroge, hvor Ludwig van Beethoven engang boede og komponerede.">
+                        A peaceful classicist manor with a vast English park, historic rose garden,
+                        and quiet corners where Ludwig van Beethoven once stayed and composed.
+                    </p>
+                    <a href="krupa.html" class="button" data-sk="ČÍTAŤ VIAC →" data-en="READ MORE →"
+                        data-da="LÆS MERE →">READ MORE →</a>
+                </div>
+
+                <!-- right column: manor illustration -->
+                <div class="sketch">
+                    <img src="images/tree4.png" alt="" class="decor trees">
+                    <img src="images/stone1.png" alt="" class="decor rock4">
+                    <img src="images/manordrawing.png" alt="Dolná Krupá Manor House" class="castle">
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="bottom">
+            <!-- left side -->
+            <div class="links">
+                <a href="index.html" data-sk="Domov" data-en="Home" data-da="Hjem">Home</a>
+
+                <a href="smolenice.html" data-sk="Smolenice" data-en="Smolenice" data-da="Smolenice">Smolenice</a>
+
+                <a href="kamen.html" data-sk="Červený Kameň" data-en="Červený Kameň" data-da="Červený Kameň">Červený
+                    Kameň</a>
+
+                <a href="krupa.html" data-sk="Dolná Krupá" data-en="Dolná Krupá" data-da="Dolná Krupá">Dolná Krupá</a>
+            </div>
+
+            <!-- center image -->
+            <div class="badge">
+                <img src="images/footersmolenice.png" alt="Smolenice Castle">
+            </div>
+
+            <!-- right side -->
+            <div class="links">
+                <a href="https://hradcervenykamen.sk/sk/domov/" target="_blank" rel="noopener" data-sk="Červený Kameň"
+                    data-en="Červený Kameň" data-da="Červený Kameň">Červený Kameň</a>
+
+                <a href="https://smolenickyzamok.sav.sk/" target="_blank" rel="noopener" data-sk="Smolenický zámok"
+                    data-en="Smolenický zámok" data-da="Smolenický zámok">Smolenický zámok</a>
+
+                <a href="https://www.kastieldolnakrupa.sk/" target="_blank" rel="noopener" data-sk="Kaštieľ Dolná Krupá"
+                    data-en="Kaštieľ Dolná Krupá" data-da="Kaštieľ Dolná Krupá">Kaštieľ Dolná Krupá</a>
+            </div>
+        </div>
+
+        <!-- Copyright notice -->
+        <p class="copyright" data-sk="© 2026 Enchanted Escapes · Skryté miesta Malých Karpát"
+            data-en="© 2026 Enchanted Escapes · Hidden Gems of the Little Carpathians"
+            data-da="© 2026 Enchanted Escapes · Skjulte perler i De Små Karpater">
+            &copy; 2026 Enchanted Escapes &middot; Hidden Gems of the Little Carpathians
+        </p>
+    </footer>
+
+    <script src="javascript.js"></script>
+</body>
+
+</html>

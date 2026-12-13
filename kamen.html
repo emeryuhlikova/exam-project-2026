@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-sk="Hrad Červený Kameň" data-en="Červený Kameň Castle" data-da="Červený Kameň Slot">Červený Kameň Castle
+    </title>
+    <link rel="icon" type="image/png" href="images/footersmolenice.png">
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="menu">
+                <a href="index.html" class="bubbles" data-sk="Domov" data-en="Home" data-da="Hjem">Home</a>
+                <a href="smolenice.html" class="bubbles" data-sk="Zámok Smolenice" data-en="Castle Smolenice"
+                    data-da="Smolenice Slot">Castle Smolenice</a>
+                <a href="kamen.html" class="bubbles" data-sk="Červený Kameň" data-en="Red stone castle"
+                    data-da="Rødsten Slot">Red stone castle</a>
+                <a href="krupa.html" class="bubbles" data-sk="Kaštieľ Dolná Krupá" data-en="Dolná Krupá Manor House"
+                    data-da="Dolná Krupá Herregård">Dolná Krupá Manor House</a>
+            </div>
+
+            <!-- search bar -->
+            <div class="box">
+                <div class="bar">
+                    <img src="images/serachicon.png" alt="Search" class="icon">
+                    <input type="text" id="searchInput" class="input" placeholder="Search places or words..."
+                        data-sk-placeholder="Hľadaj miesta alebo slová..."
+                        data-en-placeholder="Search places or words..."
+                        data-da-placeholder="Søg efter steder eller ord...">
+                    <button type="button" id="searchClear" class="clear" aria-label="Clear search">✕</button>
+                </div>
+                <div id="results" class="results"></div>
+            </div>
+
+            <!-- languages -->
+            <div class="lang">
+                <button type="button" class="btn" data-lang="sk">SK</button>
+                <span class="divider">/</span>
+                <button type="button" class="btn active" data-lang="en">EN</button>
+                <span class="divider">/</span>
+                <button type="button" class="btn" data-lang="da">DA</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- main content -->
+    <main class="container">
+        <div class="banner">
+            <img src="images/tree1.png" alt="" class="tree1">
+
+            <!-- hero banner using svg textPath so the arched title and subtitle stay sharp and scale smoothly across screen sizes -->
+            <div class="title">
+                <svg viewBox="0 0 1100 245" class="curve">
+                    <defs>
+                        <path id="arch" d="M 40,185 Q 550,25 1060,185" />
+                        <path id="sub-arch" d="M 80,225 Q 550,75 1020,225" />
+                    </defs>
+                    <text class="heading">
+                        <textPath href="#arch" startOffset="50%" text-anchor="middle" data-sk="Hrad Červený Kameň"
+                            data-en="Červený Kameň Castle" data-da="Červený Kameň Slot">
+                            Červený Kameň Castle
+                        </textPath>
+                    </text>
+                    <text class="sub-curve">
+                        <textPath href="#sub-arch" startOffset="50%" text-anchor="middle"
+                            data-sk="Nedobytá renesančná pevnosť a slávne filmové kulisy"
+                            data-en="An unconquered Renaissance fortress and famous movie set"
+                            data-da="En uindtaget renæssancefæstning og berømt filmkulisse">
+                            An unconquered Renaissance fortress and famous movie set
+                        </textPath>
+                    </text>
+                </svg>
+            </div>
+
+            <img src="images/tree2.png" alt="" class="tree2">
+        </div>
+
+        <!-- main castle illustration -->
+        <div class="kamen">
+            <img src="images/redstonecastledrawing.png" alt="Illustration of Červený Kameň Castle">
+        </div>
+
+        <!-- 01. History section -->
+        <section class="row green">
+            <div class="inner">
+                <!-- left column -->
+                <div class="text">
+                    <h1 data-sk="Od Fuggerovskej pevnosti po šľachtické sídlo Pálffyovcov"
+                        data-en="From Fugger Fortress to Noble Pálffy Residence"
+                        data-da="Fra Fugger-fæstning til adelig Pálffy-residens">
+                        From Fugger Fortress to Noble Pálffy Residence
+                    </h1>
+                    <p data-sk="Hrad Červený Kameň, založený v 13. storočí, prestaval obchodník Anton Fugger na mohutnú renesančnú pevnosť a neskôr ho rod Pálffyovcov premenil na honosné šľachtické sídlo. Vďaka svojej strategickej polohe na kopci nebol hrad nikdy dobytý v boji, hoci raz ho bez boja obsadili rakúski daňovníci kvôli pašovanému dobytku. Dnes jeho historické sály ukrývajú bohaté múzeum s viac než 13 500 kusmi dobového nábytku, keramiky a umenia."
+                        data-en="Founded in the 13th century, Červený Kameň was rebuilt by merchant Anton Fugger into a massive Renaissance fortress and later transformed by the Pálffy family into an opulent noble residence. Thanks to its strategic hilltop location, the castle was never conquered in battle, though Austrian tax collectors once occupied it without a fight over smuggled cattle. Today, its historic halls house a rich museum with over 13,500 period pieces of furniture, ceramics, and art."
+                        data-da="Červený Kameň blev grundlagt i det 13. århundrede, genopbygget af købmanden Anton Fugger som en massiv renæssancefæstning og senere forvandlet af Pálffy-familien til en storslået adelig residens. Takket være sin strategiske beliggenhed på en bakketop blev slottet aldrig erobret i kamp, selvom østrigske skatteopkrævere engang besatte det uden kamp på grund af smuglet kvæg. I dag rummer de historiske sale et rigt museum med over 13.500 stykker historiske møbler, keramik og kunst.">
+                        Founded in the 13th century, Červený Kameň was rebuilt by merchant Anton Fugger into a massive
+                        Renaissance fortress and later transformed by the Pálffy family into an opulent noble
+                        residence. Thanks to its strategic hilltop location, the castle was never conquered in battle,
+                        though Austrian tax collectors once occupied it without a fight over smuggled cattle. Today, its
+                        historic halls house a rich museum with over 13,500 period pieces of furniture, ceramics, and
+                        art.
+                    </p>
+                </div>
+                <!-- right column -->
+                <div class="photo">
+                    <img src="images/redstone1img.png" alt="Aerial view of Červený Kameň Castle">
+                </div>
+            </div>
+        </section>
+
+        <!-- 02. Underground cellars and filming location section -->
+        <section class="row reverse">
+            <div class="inner">
+                <!-- left column -->
+                <div class="photo">
+                    <img src="images/redstone2img.png" alt="Underground cellars of Červený Kameň Castle">
+                </div>
+                <!-- right column -->
+                <div class="text">
+                    <h2 data-sk="Podzemné pivnice a 100-metrová studňa"
+                        data-en="Underground cellars, and 100-Meter well"
+                        data-da="Underjordiske kældre og en 100 meter dyb brønd">
+                        Underground cellars, a 100-Meter well
+                    </h2>
+                    <p data-sk="Pod veľkolepými sálami hradu sa rozprestierajú najväčšie hradné pivnice v strednej Európe, pôvodne vybudované na skladovanie medi a tovaru pre obchodné impérium Fuggerovcov. V areáli hradu môžete nazrieť aj do 100 metrov hlbokej podzemnej studne, zatiaľ čo vežové hodiny na nádvorí odbíjajú každých pätnásť minút. Vďaka dramatickým kamenným baštám, rozľahlým nádvoriam a tajomným klenbám sa Červený Kameň stal jednou z najvyhľadávanejších filmových lokalít na Slovensku a jeho múry ožili v medzinárodných produkciách ako Zaklínač, Dračie srdce, Van Helsing či Fantaghirò."
+                        data-en="Beneath the castle's grand halls lie the largest castle cellars in Central Europe, originally built to store copper and goods for the Fugger trading empire. Inside the grounds, you can also peer down a 100-meter-deep underground well while listening to the courtyard clock tower chime every fifteen minutes. With its dramatic stone bastions, sweeping courtyards, and moody vaults, Červený Kameň has become one of Slovakia's most sought-after filming locations. Over the decades, its walls have stood in for fantasy worlds in international productions like The Witcher, Dragonheart, Van Helsing, and Fantaghirò."
+                        data-da="Under slottets storslåede sale ligger de største slotskældre i Centraleuropa, oprindeligt bygget til at opbevare kobber og varer for Fuggers handelsimperium. På slotsområdet kan du også kigge ned i en 100 meter dyb underjordisk brønd, mens gårdspladsens klokketårn slår hvert kvarter. Med sine dramatiske stenbastioner, store gårdspladser og stemningsfulde hvælvinger er Červený Kameň blevet en af Slovakiets mest eftertragtede filmlokationer, hvor murene har dannet ramme om fantasyverdener i produktioner som The Witcher, Dragonheart, Van Helsing og Fantaghirò.">
+                        Beneath the castle's grand halls lie the largest castle cellars in Central Europe, originally
+                        built to store copper and goods for the Fugger trading empire. Inside the grounds, you can also
+                        peer down a 100-meter-deep underground well while listening to the courtyard clock tower chime
+                        every fifteen minutes. With its dramatic stone bastions, sweeping courtyards, and moody vaults,
+                        Červený Kameň has become one of Slovakia's most sought-after filming locations. Over the
+                        decades, its walls have stood in for fantasy worlds in international productions like The
+                        Witcher, Dragonheart, Van Helsing, and Fantaghirò.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03. Meadows, orchards and woodland paths section -->
+        <section class="row green">
+            <div class="inner">
+                <!-- left column -->
+                <div class="text">
+                    <h2 data-sk="Slnečné lúky, staré sady a skryté lesné chodníky"
+                        data-en="Sunlit meadows, Old orchards and hidden woodland paths"
+                        data-da="Solrige enge, gamle frugtplantager og skjulte skovstier">
+                        Sunlit meadows, Old orchards and hidden woodland paths
+                    </h2>
+                    <p data-sk="Vykročte za brány pevnosti a obklopia vás široké slnečné lúky, staré ovocné sady a pokojné okraje lesov Malých Karpát. Toto chránené vtáčie územie je posiate stopami minulosti, od bývalých hradných rybníkov až po tichú pohrebnú kaplnku a kalváriu ukrytú medzi stromami. Ak hľadáte skutočne skryté miesto ďaleko od davov, prejdite popri starom židovskom cintoríne za parkovacou bránou, kde nájdete odľahlý kamenný piknikový stôl uprostred prírody. Ak sa vydáte smerom k blízkej obci Častá, môžete navštíviť aj pozoruhodný gaštan jedlý, ktorý tu stojí už viac ako 500 rokov."
+                        data-en="Step beyond the fortress gates and you are surrounded by wide sunlit meadows, old fruit orchards, and peaceful forest edges in the Little Carpathians. This protected bird area is dotted with traces of the past, from former castle ponds to a quiet burial chapel and calvary tucked among the trees. For a true hidden spot away from the crowds, walk past the old Jewish cemetery behind the parking gate to find a secluded stone picnic table nestled in nature. If you head down toward the nearby village of Častá, you can even visit a remarkable sweet chestnut tree that has stood for more than 500 years."
+                        data-da="Træd uden for fæstningens porte, og du er omgivet af brede solrige enge, gamle frugtplantager og fredelige skovbryn i De Små Karpater. Dette beskyttede fugleområde er fyldt med spor fra fortiden, fra tidligere slotsdamme til et stille gravkapel og en kalvarietrappe gemt mellem træerne. For et ægte skjult sted væk fra menneskemængden kan du gå forbi den gamle jødiske kirkegård bag parkeringsporten og finde et afsides stenbord i naturen. Går du ned mod landsbyen Častá, kan du endda besøge et bemærkelsesværdigt ægte kastanjetræ, der har stået i over 500 år.">
+                        Step beyond the fortress gates and you are surrounded by wide sunlit meadows, old fruit
+                        orchards, and peaceful forest edges in the Little Carpathians. This protected bird area is
+                        dotted with traces of the past, from former castle ponds to a quiet burial chapel and calvary
+                        tucked among the trees. For a true hidden spot away from the crowds, walk past the old Jewish
+                        cemetery behind the parking gate to find a secluded stone picnic table nestled in nature. If you
+                        head down toward the nearby village of Častá, you can even visit a remarkable sweet chestnut
+                        tree that has stood for more than 500 years.
+                    </p>
+                </div>
+                <!-- right column -->
+                <div class="photo">
+                    <img src="images/redstone3img.png" alt="Meadows and surroundings of Červený Kameň Castle">
+                </div>
+            </div>
+        </section>
+
+        <!-- Events calendar with javascript category filters -->
+        <section class="calendar">
+            <h2 data-sk="Podujatia a hradný kalendár" data-en="Events and Castle Calendar"
+                data-da="Begivenheder og slotskalender">
+                Events and Castle Calendar
+            </h2>
+            <p class="subtitle"
+                data-sk="Od divadelných predstavení a koncertov až po remeselné trhy – kultúrne podujatia oživujú Červený Kameň počas celého roka."
+                data-en="From theatre shows and live concerts to antique markets, cultural events bring Červený Kameň castle to life year-round."
+                data-da="Fra teaterforestillinger og livekoncerter til markeder bringer kulturelle begivenheder Červený Kameň Slot til live året rundt.">
+                From theatre shows and live concerts to antique markets, cultural events bring Červený Kameň castle to
+                life year-round.
+            </p>
+
+            <!-- category filter buttons -->
+            <div class="filters">
+                <button type="button" class="filter active" data-filter="music" data-sk="Hudba a divadlo"
+                    data-en="Music and Theatre" data-da="Musik og teater">Music and Theatre</button>
+
+                <button type="button" class="filter" data-filter="markets" data-sk="Trhy a remeslá"
+                    data-en="Markets and crafts" data-da="Markeder og håndværk">Markets and crafts</button>
+
+                <button type="button" class="filter" data-filter="night" data-sk="Nočné prehliadky"
+                    data-en="Night tours" data-da="Nattevandringer">Night tours</button>
+            </div>
+
+            <!-- Event cards -->
+            <div class="events">
+                <!-- music and theatre -->
+                <article class="event" data-category="music">
+                    <img src="images/evetsredstone.png" alt="Echoes of Mohács">
+                    <div class="details">
+                        <span class="date">03.07. – 04.07. · 18:00 – 19:30</span>
+                        <h3 data-sk="Ozveny Moháča" data-en="Echoes of Mohács" data-da="Ekko af Mohács">Echoes of Mohács
+                        </h3>
+                        <p data-sk="Dramatické divadelné predstavenie so živou hudbou o vzostupe rodu Pálffyovcov."
+                            data-en="Dramatic theatrical performance with live music tracing the Pálffy family's rise."
+                            data-da="Dramatisk teaterforestilling med livemusik om Pálffy-familiens opstigning.">
+                            Dramatic theatrical performance with live music tracing the Pálffy family's rise.
+                        </p>
+                    </div>
+                    <a href="https://hradcervenykamen.sk/wp-content/uploads/2026/04/Podujatia-2026.pdf" target="_blank"
+                        class="button" data-sk="ČÍTAŤ VIAC →" data-en="READ MORE →" data-da="LÆS MERE →">READ MORE →</a>
+                </article>
+
+                <article class="event" data-category="music">
+                    <img src="images/marketsandcarfts.png" alt="Legends of Červený Kameň">
+                    <div class="details">
+                        <span class="date">08.08. – 09.08. · 16:30 & 18:30</span>
+                        <h3 data-sk="Legendy Červeného Kameňa" data-en="Legends of Červený Kameň"
+                            data-da="Legender fra Červený Kameň">Legends of Červený Kameň</h3>
+                        <p data-sk="Akustické divadlo so živou hudbou o vodnom duchovi a stratenom poklade."
+                            data-en="Acoustic theatre with live music and soundscapes about a water spirit and lost treasure."
+                            data-da="Akustisk teater med livemusik om en vandånd og en forsvundet skat.">
+                            Acoustic theatre with live music and soundscapes about a water spirit and lost treasure.
+                        </p>
+                    </div>
+                    <a href="https://hradcervenykamen.sk/wp-content/uploads/2026/04/Podujatia-2026.pdf" target="_blank"
+                        class="button" data-sk="ČÍTAŤ VIAC →" data-en="READ MORE →" data-da="LÆS MERE →">READ MORE →</a>
+                </article>
+
+                <!-- markets and crafts -->
+                <article class="event hidden" data-category="markets">
+                    <img src="images/marketsandcarfts.png" alt="Červený Kameň Craft Markets">
+                    <div class="details">
+                        <span class="date">01.05. – 03.05.</span>
+                        <h3 data-sk="Remeselné trhy na Červenom Kameni" data-en="Červený Kameň Craft Markets"
+                            data-da="Håndværksmarkeder på Červený Kameň">Červený Kameň Craft Markets</h3>
+                        <p data-sk="Tradičné ručne vyrábané drevené, kovové a textilné remeslá s ochutnávkou miestnych vín."
+                            data-en="Traditional handmade wood, metal, and textile crafts with local wine tastings. Free entry."
+                            data-da="Traditionelt håndlavet træ-, metal- og tekstilhåndværk med lokal vinsmagning.">
+                            Traditional handmade wood, metal, and textile crafts with local wine tastings. Free entry.
+                        </p>
+                    </div>
+                    <a href="https://hradcervenykamen.sk/wp-content/uploads/2026/04/Podujatia-2026.pdf" target="_blank"
+                        class="button" data-sk="ČÍTAŤ VIAC →" data-en="READ MORE →" data-da="LÆS MERE →">READ MORE →</a>
+                </article>
+
+                <article class="event hidden" data-category="markets">
+                    <img src="images/evetsredstone.png" alt="Antiques Market">
+                    <div class="details">
+                        <span class="date">10.10. · 07:30 – 14:00</span>
+                        <h3 data-sk="Burza starožitností" data-en="Antiques Market" data-da="Antikvitetsmarked">Antiques
+                            Market</h3>
+                        <p data-sk="Viac než 20 rokov historického nábytku, porcelánu, vinylových platní a kníh na lúkach."
+                            data-en="Over 20 years of vintage furniture, porcelain, vinyl records, and books across the meadows."
+                            data-da="Over 20 år med vintagemøbler, porcelæn, vinylplader og bøger på slotsengene.">
+                            Over 20 years of vintage furniture, porcelain, vinyl records, and books across the meadows.
+                        </p>
+                    </div>
+                    <a href="https://hradcervenykamen.sk/wp-content/uploads/2026/04/Podujatia-2026.pdf" target="_blank"
+                        class="button" data-sk="ČÍTAŤ VIAC →" data-en="READ MORE →" data-da="LÆS MERE →">READ MORE →</a>
+                </article>
+
+                <!-- night tours -->
+                <article class="event hidden" data-category="night">
+                    <img src="images/evetsredstone.png" alt="Between Duty and Desire">
+                    <div class="details">
+                        <span class="date">09.05. · 18:00</span>
+                        <h3 data-sk="Medzi povinnosťou a túžbou" data-en="Between Duty and Desire"
+                            data-da="Mellem pligt og begær">Between Duty and Desire</h3>
+                        <p data-sk="Večerné prehliadky pri sviečkach s romantickou gitarovou hudbou a príbehmi rodu."
+                            data-en="Candlelit evening tours with romantic guitar music and noble family stories."
+                            data-da="Aftenrundvisninger i stearinlysets skær med romantisk guitarmusik og familiehistorier.">
+                            Candlelit evening tours with romantic guitar music and noble family stories.
+                        </p>
+                    </div>
+                    <a href="https://hradcervenykamen.sk/wp-content/uploads/2026/04/Podujatia-2026.pdf" target="_blank"
+                        class="button" data-sk="ČÍTAŤ VIAC →" data-en="READ MORE →" data-da="LÆS MERE →">READ MORE →</a>
+                </article>
+
+                <article class="event hidden" data-category="night">
+                    <img src="images/marketsandcarfts.png" alt="Night of Museums & Galleries">
+                    <div class="details">
+                        <span class="date">23.05. · 19:00 – 22:00</span>
+                        <h3 data-sk="Noc múzeí a galérií" data-en="Night of Museums & Galleries"
+                            data-da="Museernes og Galleriernes Nat">Night of Museums & Galleries</h3>
+                        <p data-sk="Večerné hradné interiéry po zotmení, ochutnávky vín a rozhovory s historikmi."
+                            data-en="After-dark castle interiors, wine tastings, and behind-the-scenes talks with historians."
+                            data-da="Slotsinteriører efter mørkets frembrud, vinsmagninger og samtaler med historikere.">
+                            After-dark castle interiors, wine tastings, and behind-the-scenes talks with historians.
+                        </p>
+                    </div>
+                    <a href="https://hradcervenykamen.sk/wp-content/uploads/2026/04/Podujatia-2026.pdf" target="_blank"
+                        class="button" data-sk="ČÍTAŤ VIAC →" data-en="READ MORE →" data-da="LÆS MERE →">READ MORE →</a>
+                </article>
+            </div>
+
+            <!-- link to full official event program -->
+            <p class="program-link">
+                <a href="https://hradcervenykamen.sk/sk/podujatia/" target="_blank"
+                    data-sk="Kompletný oficiálny program nájdete na oficiálnej stránke. ↗"
+                    data-en="You can find the full official program on the official website. ↗"
+                    data-da="Du kan finde det fulde officielle program på den officielle hjemmeside. ↗">
+                    You can find the full official program on the official website. ↗
+                </a>
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="bottom">
+            <!-- left side -->
+            <div class="links">
+                <a href="index.html" data-sk="Domov" data-en="Home" data-da="Hjem">Home</a>
+                <a href="smolenice.html" data-sk="Smolenice" data-en="Smolenice" data-da="Smolenice">Smolenice</a>
+                <a href="kamen.html" data-sk="Červený Kameň" data-en="Červený Kameň" data-da="Červený Kameň">Červený
+                    Kameň</a>
+                <a href="krupa.html" data-sk="Dolná Krupá" data-en="Dolná Krupá" data-da="Dolná Krupá">Dolná
+                    Krupá</a>
+            </div>
+
+            <!-- center image -->
+            <div class="badge">
+                <img src="images/footersmolenice.png" alt="Smolenice Castle">
+            </div>
+
+            <!-- right side -->
+            <div class="links">
+                <a href="https://hradcervenykamen.sk/sk/domov/" target="_blank" data-sk="Červený Kameň"
+                    data-en="Červený Kameň" data-da="Červený Kameň">Červený Kameň</a>
+                <a href="https://smolenickyzamok.sav.sk/" target="_blank" data-sk="Smolenický zámok"
+                    data-en="Smolenický zámok" data-da="Smolenický zámok">Smolenický zámok</a>
+                <a href="https://www.kastieldolnakrupa.sk/" target="_blank" data-sk="Kaštieľ Dolná Krupá"
+                    data-en="Kaštieľ Dolná Krupá" data-da="Kaštieľ Dolná Krupá">Kaštieľ Dolná Krupá</a>
+            </div>
+        </div>
+
+        <!-- Copyright notice -->
+        <p class="copyright" data-sk="© 2026 Enchanted Escapes · Skryté miesta Malých Karpát"
+            data-en="© 2026 Enchanted Escapes · Hidden Gems of the Little Carpathians"
+            data-da="© 2026 Enchanted Escapes · Skjulte perler i De Små Karpater">
+            &copy; 2026 Enchanted Escapes &middot; Hidden Gems of the Little Carpathians
+        </p>
+    </footer>
+
+    <script src="javascript.js"></script>
+</body>
+
+</html>

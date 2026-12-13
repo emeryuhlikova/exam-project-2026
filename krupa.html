@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-sk="Kaštieľ Dolná Krupá" data-en="Dolná Krupá Manor House" data-da="Dolná Krupá Herregård">Dolná Krupá
+        Manor House</title>
+    <link rel="stylesheet" href="mystyle.css">
+    <link rel="icon" type="image/png" href="images/footersmolenice.png">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="menu">
+                <a href="index.html" class="bubbles" data-sk="Domov" data-en="Home" data-da="Hjem">Home</a>
+                <a href="smolenice.html" class="bubbles" data-sk="Zámok Smolenice" data-en="Castle Smolenice"
+                    data-da="Smolenice Slot">Castle Smolenice</a>
+                <a href="kamen.html" class="bubbles" data-sk="Červený Kameň" data-en="Red stone castle"
+                    data-da="Rødsten Slot">Red stone castle</a>
+                <a href="krupa.html" class="bubbles" data-sk="Kaštieľ Dolná Krupá" data-en="Dolná Krupá Manor House"
+                    data-da="Dolná Krupá Herregård">Dolná Krupá Manor House</a>
+            </div>
+
+            <!-- search bar -->
+            <div class="box">
+                <div class="bar">
+                    <img src="images/serachicon.png" alt="Search" class="icon">
+                    <input type="text" id="searchInput" class="input" placeholder="Search places or words..."
+                        data-sk-placeholder="Hľadaj miesta alebo slová..."
+                        data-en-placeholder="Search places or words..."
+                        data-da-placeholder="Søg efter steder eller ord...">
+                    <button type="button" id="searchClear" class="clear" aria-label="Clear search">✕</button>
+                </div>
+                <div id="results" class="results"></div>
+            </div>
+
+            <!-- languages -->
+            <div class="lang">
+                <button type="button" class="btn" data-lang="sk">SK</button>
+                <span class="divider">/</span>
+                <button type="button" class="btn active" data-lang="en">EN</button>
+                <span class="divider">/</span>
+                <button type="button" class="btn" data-lang="da">DA</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- main content -->
+    <main class="container">
+        <div class="banner">
+            <img src="images/tree1.png" alt="" class="tree1">
+
+            <!-- hero banner using svg textPath so the arched title and subtitle stay sharp and scale smoothly across screen sizes -->
+            <div class="title">
+                <svg viewBox="0 0 1100 245" class="curve">
+                    <defs>
+                        <path id="arch" d="M 40,185 Q 550,25 1060,185" />
+                        <path id="sub-arch" d="M 80,225 Q 550,75 1020,225" />
+                    </defs>
+                    <text class="heading">
+                        <textPath href="#arch" startOffset="50%" text-anchor="middle" data-sk="Kaštieľ Dolná Krupá"
+                            data-en="Dolná Krupá Manor" data-da="Dolná Krupá Herregård">
+                            Dolná Krupá Manor
+                        </textPath>
+                    </text>
+                    <text class="sub-curve">
+                        <textPath href="#sub-arch" startOffset="50%" text-anchor="middle"
+                            data-sk="Kde sa romantické parkové chodníky stretávajú s históriou Brunsvikovcov"
+                            data-en="Where romantic park trails meet Brunsvik history and musical heritage"
+                            data-da="Hvor romantiske parkstier møder Brunsviks historie og musikalske arv">
+                            Where romantic park trails meet Brunsvik history and musical heritage
+                        </textPath>
+                    </text>
+                </svg>
+            </div>
+
+            <img src="images/tree2.png" alt="" class="tree2">
+        </div>
+
+        <!-- main manor illustration -->
+        <div class="krupa">
+            <img src="images/manordrawing.png" alt="Illustration of Dolná Krupá Manor House">
+        </div>
+
+        <!-- 01. History and music museum section -->
+        <section class="row green">
+            <div class="inner">
+                <!-- left column -->
+                <div class="text">
+                    <h1 data-sk="Beethoven, rod Brunsvikovcov a archív Hudobného múzea"
+                        data-en="Beethoven, Brunsvik family and Music museum archive"
+                        data-da="Beethoven, Brunsvik-familien og Musikmuseets arkiv">
+                        Beethoven, Brunsvik family and Music museum archive
+                    </h1>
+                    <p data-sk="Kaštieľ v Dolnej Krupej, spojený s rodom Brunsvikovcov a pobytmi Ludwiga van Beethovena, spája šľachtickú históriu so špecializovaným archívom Hudobného múzea zameraným na dejiny hudby a hudobných nástrojov vrátane kapitoly venovanej hudobnému životu panstva. V stálej expozícii môžu návštevníci vidieť aj originálnu knihu hostí z prelomu 19. a 20. storočia podpísanú známymi osobnosťami aj bežnými hosťami, pričom sezónne komentované prehliadky s hudobným programom (8 € na osobu) a medzinárodné konferencie o šľachtickom dedičstve oživujú príbeh tohto domu."
+                        data-en="Linked to the Brunsvik family and Ludwig van Beethoven's stays, Dolná Krupá Manor House blends aristocratic history with a dedicated music museum archive focused on the history of music and musical instruments, including a chapter devoted to the estate's musical life. Inside the permanent exhibition, visitors can also see an original turn-of-the-century guestbook (19th–20th century) signed by both well-known and everyday guests, while seasonal guided tours with musical programs (€8 per person) and international conferences on noble heritage bring the story of the house to life."
+                        data-da="Dolná Krupá Herregård er knyttet til Brunsvik-familien og Ludwig van Beethovens ophold og forener aristokratisk historie med et musikmuseumsarkiv med fokus på musikhistorie og musikinstrumenter, herunder et kapitel om godsets musikliv. I den permanente udstilling kan besøgende også se en original gæstebog fra århundredeskiftet (19.–20. århundrede) signeret af både kendte og almindelige gæster, mens sæsonbestemte rundvisninger med musikprogram (8 € pr. person) og internationale konferencer vækker husets historie til live.">
+                        Linked to the Brunsvik family and Ludwig van Beethoven's stays, Dolná Krupá Manor House blends
+                        aristocratic history with a dedicated music museum archive focused on the history of music and
+                        musical instruments, including a chapter devoted to the estate's musical life. Inside the
+                        permanent exhibition, visitors can also see an original turn-of-the-century guestbook (19th–20th
+                        century) signed by both well-known and everyday guests, while seasonal guided tours with musical
+                        programs (€8 per person) and international conferences on noble heritage bring the story of the
+                        house to life.
+                    </p>
+                </div>
+                <!-- right column -->
+                <div class="photo">
+                    <img src="images/manor1img.png" alt="Dolná Krupá Manor House and annex">
+                </div>
+            </div>
+        </section>
+
+        <!-- 02. Rose garden and cultural program section -->
+        <section class="row reverse">
+            <div class="inner">
+                <!-- left column -->
+                <div class="photo">
+                    <img src="images/manor2img.png" alt="Facade of Dolná Krupá Manor House">
+                </div>
+                <!-- right column -->
+                <div class="text">
+                    <h2 data-sk="Rozárium a kultúrny program" data-en="Rose garden and cultural program"
+                        data-da="Rosenhave og kulturprogram">
+                        Rose garden and cultural program
+                    </h2>
+                    <p data-sk="Areál, známy tradíciou pestovania ruží a romantickou atmosférou, hostí počas celého roka živé kultúrne podujatia – od podujatí pod holým nebom ako MIX-FEST počas posledného májového a prvého júnového víkendu až po komornejšie koncerty a výstavy ako „Pripraviť sa, poklad, štart!“. Exteriérové inštalácie v parku, vrátane výraznej dizajnérskej lavičky umiestnenej priamo v areáli, pozývajú návštevníkov zastaviť sa, pozrieť sa bližšie a zažiť kaštieľ aj mimo klasickej prehliadky múzea."
+                        data-en='Known for its rose garden heritage and romantic atmosphere, the estate also hosts lively cultural happenings across the year—from outdoor gatherings like MIX-FEST on the last weekend of May and first weekend of June to smaller concerts and exhibitions such as "Pripraviť sa, poklad, štart!" (Ready, treasure, go!). Along the way, outdoor installations including a noticeable designer bench placed directly in the park grounds—invite visitors to pause, look closer, and experience the manor beyond a standard museum walk.'
+                        data-da='Godset er kendt for sin rosenhavetradition og romantiske stemning og danner ramme om kulturelle begivenheder året rundt – fra udendørs arrangementer som MIX-FEST den sidste weekend i maj og første weekend i juni til mindre koncerter og udstillinger som "Pripraviť sa, poklad, štart!". Undervejs inviterer udendørs installationer – herunder en markant designerbænk placeret direkte i parken – besøgende til at stoppe op, se nærmere efter og opleve herregården ud over en almindelig museumsrundtur.'>
+                        Known for its rose garden heritage and romantic atmosphere, the estate also hosts lively
+                        cultural happenings across the year—from outdoor gatherings like MIX-FEST on the last weekend of
+                        May and first weekend of June to smaller concerts and exhibitions such as "Pripraviť sa, poklad,
+                        štart!" (Ready, treasure, go!). Along the way, outdoor installations including a noticeable
+                        designer bench placed directly in the park grounds—invite visitors to pause, look closer, and
+                        experience the manor beyond a standard museum walk.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03. English park and visitor rules section -->
+        <section class="row green">
+            <div class="inner">
+                <!-- left column -->
+                <div class="text">
+                    <h2 data-sk="Anglický park z 19. storočia a návštevný poriadok"
+                        data-en="19th-century English park and visitor rules"
+                        data-da="Engelsk park fra det 19. århundrede og besøgsregler">
+                        19th-century English park and visitor rules
+                    </h2>
+                    <p data-sk="Anglický park vytvorený na začiatku 19. storočia v štýle ideálnej antickej krajiny s jazierkami, ostrovčekom, vodopádmi a umelou jaskyňou ponúka pokojné zelené prostredie na prechádzky a objavovanie prírody. Zároveň má park jasné pravidlá ochrany prírody a vybavenia: rúbanie stromov, trhanie rastlín, ubližovanie zvieratám, používanie pyrotechniky či horľavín, poškodzovanie alebo spanie na lavičkách a organizovanie veľkých podujatí bez povolenia sú prísne zakázané."
+                        data-en="Shaped in the early 19th century to evoke an ideal ancient landscape with lakes, an island, waterfalls, and an artificial cave, the English park offers a calm green setting for walks and outdoor exploration. At the same time, park rules are clear about protecting nature and park equipment: cutting trees, picking plants, harming animals, using fireworks or flammables, damaging or sleeping on benches, and organizing large events without a permit are all forbidden."
+                        data-da="Den engelske park blev anlagt i begyndelsen af det 19. århundrede som et antikt ideallandskab med søer, en ø, vandfald og en kunstig grotte og tilbyder rolige, grønne rammer til gåture og udendørs udforskning. Samtidig er parkens regler klare omkring beskyttelse af naturen og parkens udstyr: det er forbudt at fælde træer, plukke planter, skade dyr, bruge fyrværkeri eller brandfarlige stoffer, beskadige eller sove på bænke samt afholde større arrangementer uden tilladelse.">
+                        Shaped in the early 19th century to evoke an ideal ancient landscape with lakes, an island,
+                        waterfalls, and an artificial cave, the English park offers a calm green setting for walks and
+                        outdoor exploration. At the same time, park rules are clear about protecting nature and park
+                        equipment: cutting trees, picking plants, harming animals, using fireworks or flammables,
+                        damaging or sleeping on benches, and organizing large events without a permit are all
+                        forbidden.
+                    </p>
+                </div>
+                <!-- right column -->
+                <div class="photo">
+                    <img src="images/manor3img.png" alt="English park and lake at Dolná Krupá">
+                </div>
+            </div>
+        </section>
+
+        <!-- Practical visitor info and opening hours -->
+        <section class="visit" id="details">
+            <h2 data-sk="Ako sa sem dostať, bezbariérovosť a praktické tipy"
+                data-en="Getting There, Accessibility and practical tips"
+                data-da="Sådan kommer du dertil, tilgængelighed og praktiske tips">
+                Getting There, Accessibility and practical tips
+            </h2>
+            <p class="guide"
+                data-sk="Dolná Krupá leží len 11 km severne od Trnavy a približne 60 km od Bratislavy, takže sa sem pohodlne dostanete autom aj prímestským autobusom z trnavskej autobusovej stanice z nástupišťa č. 8. Celý areál kaštieľa má bezbariérový prístup, vďaka čomu je prechádzka po panstve príjemná pre každého. Pred cestou sa oplatí pozrieť oba oficiálne weby snm.sk a kastieldolnakrupa.sk spolu s Facebookom múzea, kde nájdete najaktuálnejšie informácie o spojoch a programe."
+                data-en="Located just 11 km north of Trnava and roughly 60 km from Bratislava, Dolná Krupá is easy to reach by car or by regional bus from Trnava's main bus station at stand No. 8. The entire manor estate offers barrier-free access, making the visit comfortable for everyone. Before your trip, check both snm.sk and kastieldolnakrupa.sk alongside the museum's Facebook page for the latest route details and updates."
+                data-da="Dolná Krupá ligger kun 11 km nord for Trnava og ca. 60 km fra Bratislava og er nem at nå i bil eller med regionalbus fra Trnavas hovedbusstation ved perron nr. 8. Hele herregårdsområdet har niveaufri adgang, så besøget er behageligt for alle. Inden turen er det en god idé at tjekke både snm.sk og kastieldolnakrupa.sk samt museets Facebook-side for de nyeste ruteoplysninger og opdateringer.">
+                Located just 11 km north of Trnava and roughly 60 km from Bratislava, Dolná Krupá is easy to reach by
+                car or by regional bus from Trnava's main bus station at stand No. 8. The entire manor estate offers
+                barrier-free access, making the visit comfortable for everyone. Before your trip, check both snm.sk and
+                kastieldolnakrupa.sk alongside the museum's Facebook page for the latest route details and updates.
+            </p>
+
+            <!-- opening hours box -->
+            <div class="hours">
+                <h3 data-sk="Otváracie hodiny" data-en="Opening Hours" data-da="Åbningstider">Opening Hours</h3>
+                <p data-sk="Kaštieľ a Pamätník L. v. Beethovena: Streda až Piatok, 9:00 do 15:00"
+                    data-en="Manor House & Beethoven Memorial: Wednesday to Friday, 9:00 to 15:00"
+                    data-da="Herregård & Beethoven-mindesmærke: Onsdag til fredag, 9:00 til 15:00">
+                    Manor House & Beethoven Memorial: Wednesday to Friday, 9:00 to 15:00
+                </p>
+                <p data-sk="Vybrané soboty od 12:00 (Pondelok, Utorok a Nedeľa zatvorené)"
+                    data-en="Selected Saturdays from 12:00 (Closed Monday, Tuesday, and Sunday)"
+                    data-da="Udvalgte lørdage fra kl. 12:00 (Lukket mandag, tirsdag og søndag)">
+                    Selected Saturdays from 12:00 (Closed Monday, Tuesday, and Sunday)
+                </p>
+                <p data-sk="Anglický park: denne od 8:00 do 20:00" data-en="English Park: daily from 8:00 to 20:00"
+                    data-da="Engelsk park: dagligt fra 8:00 til 20:00">
+                    English Park: daily from 8:00 to 20:00
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="bottom">
+            <!-- left side -->
+            <div class="links">
+                <a href="index.html" data-sk="Domov" data-en="Home" data-da="Hjem">Home</a>
+                <a href="smolenice.html" data-sk="Smolenice" data-en="Smolenice" data-da="Smolenice">Smolenice</a>
+                <a href="kamen.html" data-sk="Červený Kameň" data-en="Červený Kameň" data-da="Červený Kameň">Červený
+                    Kameň</a>
+                <a href="krupa.html" data-sk="Dolná Krupá" data-en="Dolná Krupá" data-da="Dolná Krupá">Dolná
+                    Krupá</a>
+            </div>
+
+            <!-- center image -->
+            <div class="badge">
+                <img src="images/footersmolenice.png" alt="Smolenice Castle">
+            </div>
+
+            <!-- right side -->
+            <div class="links">
+                <a href="https://hradcervenykamen.sk/sk/domov/" target="_blank" data-sk="Červený Kameň"
+                    data-en="Červený Kameň" data-da="Červený Kameň">Červený Kameň</a>
+                <a href="https://smolenickyzamok.sav.sk/" target="_blank" data-sk="Smolenický zámok"
+                    data-en="Smolenický zámok" data-da="Smolenický zámok">Smolenický zámok</a>
+                <a href="https://www.kastieldolnakrupa.sk/" target="_blank" data-sk="Kaštieľ Dolná Krupá"
+                    data-en="Kaštieľ Dolná Krupá" data-da="Kaštieľ Dolná Krupá">Kaštieľ Dolná Krupá</a>
+            </div>
+        </div>
+
+        <!-- Copyright notice -->
+        <p class="copyright" data-sk="© 2026 Enchanted Escapes · Skryté miesta Malých Karpát"
+            data-en="© 2026 Enchanted Escapes · Hidden Gems of the Little Carpathians"
+            data-da="© 2026 Enchanted Escapes · Skjulte perler i De Små Karpater">
+            &copy; 2026 Enchanted Escapes &middot; Hidden Gems of the Little Carpathians
+        </p>
+    </footer>
+
+    <script src="javascript.js"></script>
+</body>
+
+</html>

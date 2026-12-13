@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-sk="Smolenický zámok" data-en="Smolenice Castle" data-da="Smolenice Slot">Smolenice Castle</title>
+    <link rel="stylesheet" href="mystyle.css">
+    <link rel="icon" type="image/png" href="images/footersmolenice.png">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="menu">
+                <a href="index.html" class="bubbles" data-sk="Domov" data-en="Home" data-da="Hjem">Home</a>
+                <a href="smolenice.html" class="bubbles" data-sk="Zámok Smolenice" data-en="Castle Smolenice"
+                    data-da="Smolenice Slot">Castle Smolenice</a>
+                <a href="kamen.html" class="bubbles" data-sk="Červený Kameň" data-en="Red stone castle"
+                    data-da="Rødsten Slot">Red stone castle</a>
+                <a href="krupa.html" class="bubbles" data-sk="Kaštieľ Dolná Krupá" data-en="Dolná Krupá Manor House"
+                    data-da="Dolná Krupá Herregård">Dolná Krupá Manor House</a>
+            </div>
+            <!-- search bar -->
+            <div class="box">
+                <div class="bar">
+                    <img src="images/serachicon.png" alt="Search" class="icon">
+                    <input type="text" id="searchInput" class="input" placeholder="Search places or words..."
+                        data-sk-placeholder="Hľadaj miesta alebo slová..."
+                        data-en-placeholder="Search places or words..."
+                        data-da-placeholder="Søg efter steder eller ord...">
+                    <button type="button" id="searchClear" class="clear" aria-label="Clear search">✕</button>
+                </div>
+                <div id="results" class="results"></div>
+            </div>
+            <!-- languages -->
+            <div class="lang">
+                <button type="button" class="btn" data-lang="sk">SK</button>
+                <span class="divider">/</span>
+                <button type="button" class="btn active" data-lang="en">EN</button>
+                <span class="divider">/</span>
+                <button type="button" class="btn" data-lang="da">DA</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- main content -->
+    <main class="container">
+        <div class="banner">
+            <img src="images/tree1.png" alt="" class="tree1">
+
+            <!-- hero banner using svg textPath so the arched title and subtitle stay sharp and scale smoothly across screen sizes -->
+            <div class="title">
+                <svg viewBox="0 0 1100 245" class="curve">
+                    <defs>
+                        <path id="arch" d="M 40,185 Q 550,25 1060,185" />
+                        <path id="sub-arch" d="M 80,225 Q 550,75 1020,225" />
+                    </defs>
+                    <text class="heading">
+                        <textPath href="#arch" startOffset="50%" text-anchor="middle" data-sk="Smolenický zámok"
+                            data-en="Smolenice castle" data-da="Smolenice Slot">
+                            Smolenice castle
+                        </textPath>
+                    </text>
+                    <text class="sub-curve">
+                        <textPath href="#sub-arch" startOffset="50%" text-anchor="middle"
+                            data-sk="Rozprávková pevnosť, kde sa nachádza stredoveká história"
+                            data-en="A fairy-tale fortress where medieval history meets Little Carpathian forest trails"
+                            data-da="En eventyrlig fæstning, hvor middelalderhistorie møder skovstierne i Lille Karpaterne">
+                            A fairy-tale fortress where medieval history meets Little Carpathian forest trails
+                        </textPath>
+                    </text>
+                </svg>
+            </div>
+
+            <img src="images/tree2.png" alt="" class="tree2">
+        </div>
+
+        <!-- main castle illustration -->
+        <div class="smolenice">
+            <img src="images/drawingsmolenice.png" alt="Illustration of Smolenice Castle">
+        </div>
+
+        <!-- 01. History section -->
+        <section class="row green">
+            <div class="inner">
+                <!-- left column-->
+                <div class="text">
+                    <h1 data-sk="Od stredovekej pevnosti k rozprávkovému sídlu"
+                        data-en="From Medieval Fortress to Fairy-tale residence"
+                        data-da="Fra middelalderfæstning til eventyrlig residens">
+                        From Medieval Fortress to Fairy-tale residence
+                    </h1>
+                    <p data-sk="Smolenický zámok, týčiaci sa na skalnatom kopci na rozhraní Malých Karpát a Trnavskej pahorkatiny, stojí na základoch stredovekej strážnej pevnosti zo 14. storočia, ktorá strážila horské priesmyky. O stáročia neskôr rodina Pálffyovcov premenila ruiny na romantické neogotické šľachtické sídlo a dala mu jeho ikonické rozprávkové veže, kamenné nádvoria a nadčasovú siluetu. Dnes slúži ako Kongresové centrum Slovenskej akadémie vied, no svoje brány necháva otvorené zvedavým cestovateľom a víkendovým objaviteľom."
+                        data-en="Rising dramatically on a rocky hill where the Little Carpathians meet the Trnava Uplands, Smolenice Castle stands on the foundations of a 14th-century medieval watch-fortress built to guard the mountain passes. Centuries later, the Pálffy family transformed the ruins into a romantic Neo-Gothic noble residence, giving the castle its iconic fairy-tale towers, stone courtyards, and timeless storybook silhouette. Today, it acts as the Congress Centre of the Slovak Academy of Sciences while keeping its gates open to curious travelers and weekend explorers."
+                        data-da="Smolenice Slot rejser sig dramatisk på en klippebakke, hvor De Små Karpater møder Trnava-højlandet, og står på fundamenterne af en middelalderlig vagtfæstning fra det 14. århundrede. Århundreder senere omdannede Pálffy-familien ruinerne til en romantisk nygotisk adelsresidens med ikoniske eventyrtårne og stengårde. I dag fungerer det som kongrescenter for Det Slovakiske Videnskabsakademi, mens portene holdes åbne for nysgerrige rejsende.">
+                        Rising dramatically on a rocky hill where the Little Carpathians meet the Trnava Uplands,
+                        Smolenice Castle stands on the foundations of a 14th-century medieval watch-fortress built to
+                        guard the mountain passes. Centuries later, the Pálffy family transformed the ruins into a
+                        romantic Neo-Gothic noble residence, giving the castle its iconic fairy-tale towers, stone
+                        courtyards, and timeless storybook silhouette. Today, it acts as the Congress Centre of the
+                        Slovak Academy of Sciences while keeping its gates open to curious travelers and weekend
+                        explorers.
+                    </p>
+                </div>
+                <!-- right column -->
+                <div class="photo">
+                    <img src="images/smolenice1img.png"
+                        alt="Aerial view of Smolenice Castle surrounded by green forest">
+                </div>
+            </div>
+        </section>
+
+        <!-- 02. Tower and english park section -->
+        <section class="row reverse">
+            <div class="inner">
+                <!-- left column -->
+                <div class="photo">
+                    <img src="images/smolenice2img.png"
+                        alt="Green lawns and trees in the English park of Smolenice Castle">
+                </div>
+                <!-- right column-->
+                <div class="text">
+                    <h2 data-sk="99 schodov za panoramatickými výhľadmi a anglický park"
+                        data-en="99 Stairs to Panorama views and the English park"
+                        data-da="99 trin til panoramaudsigt og den engelske park">
+                        99 Stairs to Panorama views and the English park
+                    </h2>
+                    <p data-sk="Vstúpte za hradné múry počas komentovanej prehliadky a preskúmajte historické salóny, hradnú kaplnku a centrálnu vyhliadkovú vežu, na ktorú vedie 99 schodov za širokým panoramatickým výhľadom na zalesnené kopce a údolie pod vami. Vonku ponúka voľne prístupný anglický zámocký park pokojnú zelenú oázu plnú starých stromov, tichých chodníkov a otvorených trávnikov. Na rozdiel od interiéru zámku sú v parku vítaní aj psy na vôdzke, čo z neho robí príjemné miesto na pomalé popoludňajšie prechádzky."
+                        data-en="Step inside the castle walls on a guided tour to explore its historic salons, the Castle Chapel, and the central lookout tower reached by climbing 99 stairs for sweeping panoramic views across the forested hills and valley below. Outside, the freely accessible English castle park offers a peaceful green sanctuary filled with ancient trees, quiet walking paths, and open lawns. Unlike the castle interiors, the leafy grounds welcome dogs on a leash, making it an easygoing spot for slow afternoon strolls."
+                        data-da="Træd indenfor bag slotsmurene på en guidet tur og udforsk de historiske saloner, slotskapellet og det centrale udsigtstårn med 99 trin og panoramaudsigt over de skovklædte bakker. Udenfor tilbyder den frit tilgængelige engelske slotspark en fredelig grøn oase med gamle træer og stille stier. I modsætning til slottets indre er hunde i snor velkomne i parken til rolige eftermiddagsture.">
+                        Step inside the castle walls on a guided tour to explore its historic salons, the Castle
+                        Chapel, and the central lookout tower reached by climbing 99 stairs for sweeping panoramic views
+                        across the forested hills and valley below. Outside, the freely accessible English castle park
+                        offers a peaceful green sanctuary filled with ancient trees, quiet walking paths, and open
+                        lawns. Unlike the castle interiors, the leafy grounds welcome dogs on a leash, making it an
+                        easygoing spot for slow afternoon strolls.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03. Hiking trails and nature section -->
+        <section class="row green">
+            <div class="inner">
+                <!-- left column -->
+                <div class="text">
+                    <h2 data-sk="Brána k chodníkom Malých Karpát a piknikom v prírode"
+                        data-en="A Gateway to Little Carpathian trails and picnic escapes"
+                        data-da="En port til stierne i De Små Karpater og picnicudflugter">
+                        A Gateway to Little Carpathian trails and picnic escapes
+                    </h2>
+                    <p data-sk="Zámocký park obklopený hlbokými lesmi je prirodzeným východiskovým bodom pre turistické trasy v Malých Karpatoch a celodenné výlety do prírody. Od brán parku vedú lesné chodníky priamo k starovekému hradisku Molpír, podzemným útvarom jaskyne Driny alebo k náučnej včelárskej záhrade Nektária len 15 minút chôdze z kopca. Ak uprednostňujete pomalšie tempo, môžete si vopred objednať piknikový kôš v kaviarni na nádvorí, požičať si bicykel a stráviť popoludnie oddychom v tráve pod zámockými vežami."
+                        data-en="Surrounded by deep woods, the castle park is a natural starting point for Little Carpathian hiking routes and full-day nature trips. From the park gates, forest trails lead directly to the ancient Molpír archaeological site, the underground formations of Driny Cave, or the Nektária educational beekeeping garden just 15 minutes downhill. If you prefer a slower pace, you can pre-order a gourmet picnic basket from the courtyard café, rent a bike, and spend the afternoon relaxing in the grass beneath the castle towers."
+                        data-da="Omgivet af dybe skove er slotsparken et naturligt udgangspunkt for vandreruter i De Små Karpater og heldagsudflugter i naturen. Fra parkens porte fører skovstier direkte til det arkæologiske område Molpír, Dryppestenshulen Driny eller bihaven Nektária kun 15 minutter ned ad bakke. Foretrækker du et roligere tempo, kan du forudbestille en picnickurv fra slotsgårdens café, leje en cykel og slappe af i græsset under tårnene.">
+                        Surrounded by deep woods, the castle park is a natural starting point for Little Carpathian
+                        hiking routes and full-day nature trips. From the park gates, forest trails lead directly to
+                        the ancient Molpír archaeological site, the underground formations of Driny Cave, or the
+                        Nektária educational beekeeping garden just 15 minutes downhill. If you prefer a slower pace,
+                        you can pre-order a gourmet picnic basket from the courtyard café, rent a bike, and spend the
+                        afternoon relaxing in the grass beneath the castle towers.
+                    </p>
+                </div>
+
+                <!-- right column -->
+                <div class="photo">
+                    <img src="images/smolenice3img.png"
+                        alt="View of Little Carpathian hills and Smolenice Castle in the distance">
+                </div>
+            </div>
+        </section>
+
+        <!-- Visitor tips with external links -->
+        <div class="icons">
+            <a href="https://www.smolenice.com/21298/hradisko-molpir" target="_blank" class="item">
+                <img src="images/camera.png" alt="Best Photo Spots">
+                <h3 data-sk="Najlepšie miesta na fotenie" data-en="Best Photo Spots" data-da="Bedste fotosteder">
+                    Best Photo Spots
+                </h3>
+                <p data-sk="Terasa na nádvorí, dolný okraj anglického parku, vrchol zámockej veže a vyhliadka na hradisku Molpír."
+                    data-en="Courtyard terrace, lower edge of the English park, top of the tower, and the Molpír hillfort viewpoint."
+                    data-da="Terrassen i slotsgården, den nederste del af den engelske park, toppen af tårnet og udsigtspunktet ved Molpír.">
+                    Courtyard terrace, lower edge of the English park, top of the tower, and the Molpír hillfort
+                    viewpoint.
+                </p>
+            </a>
+
+            <a href="https://www.smolenice.com/parkovanie" target="_blank" class="item">
+                <img src="images/pin.png" alt="Parking & Access">
+                <h3 data-sk="Parkovanie a prístup" data-en="Parking & Access" data-da="Parkering og adgang">
+                    Parking & Access
+                </h3>
+                <p data-sk="Platené parkovisko pod kopcom s krátkou prechádzkou nahor cez park; autobusy zastavujú v obci Smolenice."
+                    data-en="Paid parking below the hill with a short walk up through the park; buses stop in Smolenice."
+                    data-da="Betalingsparkering neden for bakken med en kort gåtur op gennem parken; busser stopper i Smolenice.">
+                    Paid parking below the hill with a short walk up through the park; buses stop in Smolenice.
+                </p>
+            </a>
+
+            <a href="https://www.vcelovina.cz/" target="_blank" class="item">
+                <img src="images/coffecup.png" alt="Coffee & Picnic">
+                <h3 data-sk="Káva a piknik" data-en="Coffee & Picnic" data-da="Kaffe og picnic">
+                    Coffee & Picnic
+                </h3>
+                <p data-sk="Kaviareň na nádvorí počas otváracích hodín, piknikové koše na rezerváciu alebo zastávka vo Včelovine pod zámkom."
+                    data-en="Café in the courtyard during opening hours, picnic baskets by reservation, or a sweet stop at Včelovina below the castle."
+                    data-da="Café i slotsgården i åbningstiden, picnickurve på bestilling eller et sødt stop hos Včelovina neden for slottet.">
+                    Café in the courtyard during opening hours, picnic baskets by reservation, or a sweet stop at
+                    Včelovina below the castle.
+                </p>
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="bottom">
+            <!-- left side -->
+            <div class="links">
+                <a href="index.html" data-sk="Domov" data-en="Home" data-da="Hjem">Home</a>
+                <a href="smolenice.html" data-sk="Smolenice" data-en="Smolenice" data-da="Smolenice">Smolenice</a>
+                <a href="kamen.html" data-sk="Červený Kameň" data-en="Červený Kameň" data-da="Červený Kameň">Červený
+                    Kameň</a>
+                <a href="krupa.html" data-sk="Dolná Krupá" data-en="Dolná Krupá" data-da="Dolná Krupá">Dolná
+                    Krupá</a>
+            </div>
+
+            <!-- center image -->
+            <div class="badge">
+                <img src="images/footersmolenice.png" alt="Smolenice Castle">
+            </div>
+
+            <!-- right side -->
+            <div class="links">
+                <a href="https://hradcervenykamen.sk/sk/domov/" target="_blank" rel="noopener" data-sk="Červený Kameň"
+                    data-en="Červený Kameň" data-da="Červený Kameň">Červený Kameň</a>
+                <a href="https://smolenickyzamok.sav.sk/" target="_blank" rel="noopener" data-sk="Smolenický zámok"
+                    data-en="Smolenický zámok" data-da="Smolenický zámok">Smolenický zámok</a>
+                <a href="https://www.kastieldolnakrupa.sk/" target="_blank" rel="noopener" data-sk="Kaštieľ Dolná Krupá"
+                    data-en="Kaštieľ Dolná Krupá" data-da="Kaštieľ Dolná Krupá">Kaštieľ Dolná Krupá</a>
+            </div>
+        </div>
+
+        <!-- Copyright notice -->
+        <p class="copyright" data-sk="© 2026 Enchanted Escapes · Skryté miesta Malých Karpát"
+            data-en="© 2026 Enchanted Escapes · Hidden Gems of the Little Carpathians"
+            data-da="© 2026 Enchanted Escapes · Skjulte perler i De Små Karpater">
+            &copy; 2026 Enchanted Escapes &middot; Hidden Gems of the Little Carpathians
+        </p>
+    </footer>
+
+    <script src="javascript.js"></script>
+</body>
+
+</html>
